@@ -89,7 +89,6 @@ import {
   parseMoney,
   relDays,
   shortAddr,
-  splitsExplorerAccount,
   usdcBaseUnitsToDollars,
 } from "#lib/format.ts";
 import {
@@ -967,11 +966,11 @@ function CapTable({
             <td colSpan={3}>
               {record.pactToken ? (
                 <>
-                  Verify this cap table on the Splits explorer:{" "}
+                  Verify this cap table on Basescan:{" "}
                   <AddressLink
                     className="value-link"
                     address={record.pactToken}
-                    href={splitsExplorerAccount(record.pactToken)}
+                    href={basescanAddress(record.pactToken)}
                   />
                 </>
               ) : (
