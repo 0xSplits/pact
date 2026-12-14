@@ -15,8 +15,8 @@ Each raise is its own pair of contracts on Base, deployed together:
 
 ## PactToken
 
-The cap table is a [liquid split](https://splits.org/protocol/docs/templates/liquid): revenue sent to the token (ETH or ERC-20)
-is distributable to holders in proportion to their units via [Splits](https://splits.org/protocol/docs/core/split).
+The cap table is a [liquid split](https://github.com/0xSplits/protocol/blob/main/docs/liquid-split.md): revenue sent to the token (ETH or ERC-20)
+is distributable to holders in proportion to their units via [Splits](https://github.com/0xSplits/protocol/blob/main/docs/split-v1.md).
 
 - **The token never holds its own units.** The constructor rejects a
   holder equal to the token itself.
